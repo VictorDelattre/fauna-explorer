@@ -1,0 +1,129 @@
+/* styles.css */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#sidebar {
+  position: absolute;
+  width: 250px;
+  height: 100%;
+  overflow-y: auto;
+  padding: 0 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+#map-container {
+  position: relative;
+  margin-left: 300px;
+  width: calc(100% - 310px);
+  height: 99vh;
+  display: flex;
+  flex-direction: column; /* Allows stacking SVGs vertically */
+}
+
+#map-container svg {
+  transition: all 0.5s ease;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  background-color: rgba(194, 240, 255, 0.2);
+}
+
+.legend {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  z-index: 999;
+}
+
+.hidden {
+  display: none;
+}
+
+.feedback-container {
+  border: none !important; /* Remove border */
+  display: flex; /* Align input and icon inline */
+  align-items: center; /* Center vertically */
+}
+
+/* fix width for place holder in Search bar for Species */
+.selectize-input input {
+  width: 100% !important; /* Force the input to take 100% width */
+  min-width: 100% !important; /* Prevent it from shrinking */
+  box-sizing: border-box; /* Ensure padding and border don't affect width */
+}
+
+button {
+  padding: 8px 12px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #69b3a2;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #40a9f3;
+}
+
+/* Specific styles for sorting and reset buttons */
+#sort-toggle-button {
+  background-color: #f0ad4e;
+}
+
+#sort-toggle-button:hover {
+  background-color: #ec971f;
+}
+
+/* Styles for the filter section */
+#graph-filters {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+}
+
+#graph-filters label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+#graph-filters select {
+  padding: 5px;
+  font-size: 14px;
+}
+
+/* Styles for the charts container */
+#charts-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* Evenly distribute space between charts */
+  align-items: flex-start; /* Align charts at the top */
+  padding: 20px;
+  gap: 20px; /* Space between the charts */
+  flex-wrap: nowrap; /* Prevent wrapping to avoid stacking */
+  overflow-x: auto; /* Allow horizontal scrolling if necessary */
+}
+
+/* Styles for individual chart sections */
+#bar-chart-section, #pie-chart-section {
+  flex: 1 1 45%; /* Grow and shrink with a base width of 45% */
+  min-width: 300px; /* Minimum width to ensure readability */
+  box-sizing: border-box; /* Include padding and border in width calculations */
+}
+
+/* Adjust SVG sizes to be responsive within their containers */
+#bar-chart-container, #pie-chart-container {
+  width: 100%;
+  height: 500px; /* Set a fixed height or make it responsive as needed */
+}
+
+/* Media query for very small screens */
+@media (max-width: 600px) {
+  #charts-container {
+    flex-direction: column;
+  }
+}

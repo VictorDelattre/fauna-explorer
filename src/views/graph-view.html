@@ -1,0 +1,42 @@
+<!-- views/graph-view.html -->
+<div id="graph-view">
+  <!-- Header for Graph View -->
+  <header>
+    <h1>Interactive Graphs</h1>
+  </header>
+
+  <!-- Filter Controls -->
+  <section id="graph-filters">
+    <label for="group-filter">Filter by Animal Group:</label>
+    <select id="group-filter">
+      <option value="all">All</option>
+      <option value="amphibians">Amphibians</option>
+      <option value="mammals">Mammals</option>
+      <option value="reptiles">Reptiles</option>
+    </select>
+    <label for="category-filter">Filter by Extinction Category:</label>
+    <select id="category-filter">
+      <option value="all">All</option>
+      <option value="LC">LC</option>
+      <option value="NT">NT</option>
+      <option value="VU">VU</option>
+      <option value="EN">EN</option>
+      <option value="CR">CR</option>
+      <option value="EW">EW</option>
+      <option value="EX">EX</option>
+    </select>
+  </section>
+
+  <!-- Container for Both Charts -->
+  <section id="charts-container">
+    <!-- Container for the Bar Chart -->
+    <div id="bar-chart-section">
+      <div id="bar-chart-container"></div>
+    </div>
+
+    <!-- Container for the Pie Chart -->
+    <div id="pie-chart-section">
+      <div id="pie-chart-container"></div>
+    </div>
+  </section>
+</div>

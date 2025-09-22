@@ -1,0 +1,22 @@
+# Rust build output
+/target/
+
+# wasm-pack / wasm-bindgen generated package
+/pkg/
+
+# Transient artifacts
+/*.wasm
+**/*.d
+**/*.rlib
+**/*.rmeta
+
+# Nix / direnv
+shell.nix
+.direnv/
+.envrc
+/result
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.log
